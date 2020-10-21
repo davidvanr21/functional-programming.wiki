@@ -3,6 +3,11 @@ Thursday
 - freeCodeCamp
 - Fun Fun Function
 
+Todo's
+- Debriefing Volkskrant
+- Learning coding
+- Practise with survey
+
 # Wednesday 21 October
 
 Today we started with a very nice live-coding lesson from Laurens. I learned really much from this college because the things Laurends told us were for the beginners.
