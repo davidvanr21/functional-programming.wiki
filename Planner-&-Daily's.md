@@ -13,7 +13,7 @@ Todo's
 Today we started with a very nice live-coding lesson from Laurens. I learned really much from this college because the things Laurends told us were for the beginners.
 
 A few things that I've learned:
-- How to make a localhost on your mac
+- How to make a localhost on your mac (python)
 - How to connect data to your JS file
 - Functions can only have 1 return
 
