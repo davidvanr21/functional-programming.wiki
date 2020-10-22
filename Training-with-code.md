@@ -25,3 +25,5 @@ Commands for the Terminal I learned:
 - `git commit -m '<message>'`
 - `git push`
 - `git pull`
+
+Fun Fun Function training
