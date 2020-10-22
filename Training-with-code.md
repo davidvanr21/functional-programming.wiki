@@ -26,4 +26,102 @@ Commands for the Terminal I learned:
 - `git push`
 - `git pull`
 
-Fun Fun Function training
+# Fun Fun Function training
+## Part 1
+Functions are values
+
+Basic function
+
+```jsx
+console.log('Fun Fun Function')
+
+var triple = function(x){
+    return x*3
+}
+
+var waffle = triple
+console.log(waffle(30))
+```
+
+Result in console === "90"
+
+*Exercise filtering data*
+
+First I made this array which is a variable with an array. It contains the kind of animal and a name that is given by each animal.
+
+```jsx
+console.log('Fun Fun Function - Animals')
+
+var animals = [
+    {name: 'Fluffykins',    species: 'rabbit'},
+    {name: 'Caro',          species: 'dog'},
+    {name: 'Hamilton',      species: 'dog'},
+    {name: 'Harold',        species: 'fish'},
+    {name: 'Ursula',        species: 'cat'},
+    {name: 'Jimmy',         species: 'fish'},
+]
+```
+
+The code we will use to filter the dogs out of the complete array would look like this:
+
+```jsx
+var dogs = animals.filter(function(animal){
+    return animal.species === 'dog'
+})
+```
+
+The second codeline is easy to understand because the system will look for the species with the name 'dog'. === means equal value and equal type ([source](https://www.w3schools.com/js/js_comparisons.asp))
+
+You can split the code in two seperete parts. That will look like this:
+
+```jsx
+var isDog = function(animal){
+    return animal.species === 'dog'
+}
+
+var dogs = animals.filter(isDog)
+```
+
+The var isDog is just a function that checks of an object is a dog. It had nothing to do with filtering yet. The var dog will handle the filtering of the object.
+
+It's also possible to do the exact opposite. By this I mean filtering all the objects except the dogs. You can use the "reject" in stead of "filter".
+
+```jsx
+var otherAnimals = animals.reject(isDog)
+```
+
+So what are we seeing when we console.log the "dogs" variable? This is what will appear in the console:
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/090650be-ec76-448d-9862-35a08ecb2ac2/Screenshot_2020-10-22_at_12.32.05.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/090650be-ec76-448d-9862-35a08ecb2ac2/Screenshot_2020-10-22_at_12.32.05.png)
+
+But now I just want to see the name of the dogs. How could we do this?
+
+First I tried this method. But it won't work here because it will nog select the parts within the arrays of the name and species. But it will look voor the entire codeline. First I thought it will pick only the "name" of the array because I've set "0" in the codeline.
+
+```jsx
+console.log(dogs.slice(0))
+```
+
+To come up with a good codeline, I am writing exactly what I want the code to do:
+
+*From the variable "animals" I want to show the "name" of the "species" that are equal to "dog".*
+
+I askes Chelsea Doeleman to help me out. She came with the next code:
+
+```jsx
+console.log(dogs.map(dog => dog.name))
+```
+
+With this codeline, the browser will loop all dogs and will only show the names next. So this is what you'll see in the console:
+
+
+
+## General theory
+
+What are higher functions good for?
+
+- Composition > small functions into other functions
+
+Call-back functions
+
+Filter will loop trough each item of the array
