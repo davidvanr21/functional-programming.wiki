@@ -32,7 +32,7 @@ In this videos we will practise with a few different Higher Order Functions
 Part 1 is about "filter" and "reject"
 Part 2 is about "map
 
-## Part 1
+## Part 1 - Filter
 Functions are values
 
 Basic function
@@ -131,10 +131,32 @@ Call-back functions
 
 Filter will loop trough each item of the array
 
-##Part 2 - Maps
+## Part 2 - Maps
 Also like a filter, it goed through an array. But unlike "filter" it doesn't throw the objects away, instead it transforms them.
 We will use the same animals array as in part 1.
 Because "map" is also a function on the array object, we can use it like this:
 ```jsx
 var names = animal.map()
+```
+To get al the names visual in the console, the following code is required:
+```jsx
+var names = animals.map(function(animal){
+    return animal.name
+})
+```
+U can expend the code a little bit by adding the next couple of things
+
+```jsx
+var names = animals.map(function(animal){
+    return animal.name + ' is a ' + animal.species
+})
+```
+Then what you would see in the console is:
+
+<img width="456" alt="Screenshot 2020-10-22 at 14 36 59" src="https://user-images.githubusercontent.com/50579850/96872607-208ff800-1474-11eb-9498-3b428d6f92d2.png">
+
+### Arrow functions
+It can be easier by using arrow functions. It works like this:
+```jsx
+var names = animals.map((animal) => animal.name)
 ```
