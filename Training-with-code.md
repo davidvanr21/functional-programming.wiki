@@ -1,6 +1,6 @@
 # Training
 
-Because I'm new to the Tech-world, I need to exercise a lot with the different types of languages. On the TechTrack site are a few recourses available that I'm going to use. Today, on the 20th of October, 
+Because I'm new to the Tech-world, I need to exercise a lot with the different types of languages. On the TechTrack site are a few recourses available that I'm going to use.
 
 Things I learned in the first 2 days
 Languages we use:
@@ -26,11 +26,14 @@ Commands for the Terminal I learned:
 - `git push`
 - `git pull`
 
+
 # Fun Fun Function training
 ##Overall
 In this videos we will practise with a few different Higher Order Functions
-Part 1 is about "filter" and "reject"
+Part 1 is about "filter" and "reject" (and find)
 Part 2 is about "map
+
+All this functions are based on list-transformation. They turn your list into something else. 
 
 ## Part 1 - Filter
 Functions are values
@@ -130,6 +133,7 @@ What are higher functions good for?
 Call-back functions
 
 Filter will loop trough each item of the array
+You can use the function "find" to get a result of 1 array.
 
 ## Part 2 - Maps
 Also like a filter, it goed through an array. But unlike "filter" it doesn't throw the objects away, instead it transforms them.
@@ -160,3 +164,24 @@ It can be easier by using arrow functions. It works like this:
 ```jsx
 var names = animals.map((animal) => animal.name)
 ```
+
+## Part 3 -  Reduce
+
+An method you can use for different kind of actions. In the example from the video we used "reduce" and "sum" to sum up all the amount values.
+```jsx
+var orders = [
+    { amount: 250 },
+    { amount: 400 },
+    { amount: 100 },
+    { amount: 325 }
+]
+
+var totalAmount = orders.reduce((sum, order) => sum + order.amount, 0)
+
+console.log(totalAmount);
+```
+
+In the console we will see the total sum of 1075.
+
+## Part 4 - Advanced Reduce
+
