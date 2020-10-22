@@ -1,8 +1,10 @@
 # Fun Fun Function training
 ## Overall
 In this videos we will practise with a few different Higher Order Functions
-- Part 1 is about "filter" and "reject" (and find)
-- Part 2 is about "map
+- [Part 1](https://github.com/davidvanr21/functional-programming/wiki/Fun-Fun-Function/_edit#part-1---filter) is about "filter" and "reject" (and find)
+- [Part 2](https://github.com/davidvanr21/functional-programming/wiki/Fun-Fun-Function/_edit#part-2---maps) is about "map
+- [Part 3](https://github.com/davidvanr21/functional-programming/wiki/Fun-Fun-Function/_edit#part-3----reduce)
+- [Part 4](https://github.com/davidvanr21/functional-programming/wiki/Fun-Fun-Function/_edit#part-4---advanced-reduce)
 
 All this functions are based on list-transformation. They turn your list into something else. 
 
