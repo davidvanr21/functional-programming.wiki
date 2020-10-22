@@ -92,7 +92,7 @@ var otherAnimals = animals.reject(isDog)
 
 So what are we seeing when we console.log the "dogs" variable? This is what will appear in the console:
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/090650be-ec76-448d-9862-35a08ecb2ac2/Screenshot_2020-10-22_at_12.32.05.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/090650be-ec76-448d-9862-35a08ecb2ac2/Screenshot_2020-10-22_at_12.32.05.png)
+<img width="467" alt="Screenshot 2020-10-22 at 12 32 05" src="https://user-images.githubusercontent.com/50579850/96862613-00f1d300-1466-11eb-865f-f2688e4ad564.png">
 
 But now I just want to see the name of the dogs. How could we do this?
 
@@ -114,7 +114,7 @@ console.log(dogs.map(dog => dog.name))
 
 With this codeline, the browser will loop all dogs and will only show the names next. So this is what you'll see in the console:
 
-
+<img width="463" alt="Screenshot 2020-10-22 at 12 51 33" src="https://user-images.githubusercontent.com/50579850/96862534-e3246e00-1465-11eb-86d4-09c36c11a316.png">
 
 ## General theory
 
