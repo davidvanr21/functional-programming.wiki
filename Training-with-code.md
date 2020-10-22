@@ -27,6 +27,11 @@ Commands for the Terminal I learned:
 - `git pull`
 
 # Fun Fun Function training
+##Overall
+In this videos we will practise with a few different Higher Order Functions
+Part 1 is about "filter" and "reject"
+Part 2 is about "map
+
 ## Part 1
 Functions are values
 
@@ -125,3 +130,11 @@ What are higher functions good for?
 Call-back functions
 
 Filter will loop trough each item of the array
+
+##Part 2 - Maps
+Also like a filter, it goed through an array. But unlike "filter" it doesn't throw the objects away, instead it transforms them.
+We will use the same animals array as in part 1.
+Because "map" is also a function on the array object, we can use it like this:
+```jsx
+var names = animal.map()
+```
