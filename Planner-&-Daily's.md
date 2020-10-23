@@ -8,7 +8,13 @@ Todo's
 - Learning coding
 - Practise with survey
 
-# Thursday 22 october
+# Friday 23 October
+Today 
+
+# Thursday 22 October
+Today was a really productive day on the aspect of practising. I've watched 4 video's of funFunFunction and really went into the code. I've documented the things I learned in the Code Training aspect. I did several exercises with simple code functions and tried to explain them.
+
+Tomorrow I want to dive in the survey data and try to filter the code.
 
 # Wednesday 21 October
 
