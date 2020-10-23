@@ -1,9 +1,10 @@
 # General
 [Debrief](https://github.com/davidvanr21/functional-programming/wiki/Debrief)
 
+[Planner & Daily's](https://github.com/davidvanr21/functional-programming/wiki/Planner-&-Daily's)
+
 
 # Survey Data
-
 [Data Cleaning](https://github.com/davidvanr21/functional-programming/wiki/Data-Cleaning)
 
 
