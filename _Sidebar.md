@@ -7,3 +7,7 @@
 [Fun Fun Function](https://github.com/davidvanr21/functional-programming/wiki/Fun-Fun-Function)
 
 [freeCodeCamp](https://github.com/davidvanr21/functional-programming/wiki/freeCodeCamp)
+
+# Survey Data
+
+[Data Cleaning](https://github.com/davidvanr21/functional-programming/wiki/Data-Cleaning)
