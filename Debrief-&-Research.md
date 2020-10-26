@@ -6,3 +6,9 @@ This is the subject we're going to focus on the coming weeks. With different kin
 
 ## Questions to think about
 To come up with a good idea for this project, I want to
+
+Research
+Miro mappies
+
+Vragen die misschien interessant kunnen zijn
+- 
