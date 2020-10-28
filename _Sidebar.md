@@ -3,6 +3,12 @@
 
 [Planner & Daily's](https://github.com/davidvanr21/functional-programming/wiki/Planner-&-Daily's)
 
+# Concept Creation
+
+- Brainstorm
+- Plan + schets
+
+
 
 # Survey Data
 [Data Cleaning](https://github.com/davidvanr21/functional-programming/wiki/Data-Cleaning)
