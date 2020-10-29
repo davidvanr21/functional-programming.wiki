@@ -18,10 +18,12 @@ Next I've been busy with exercises from freeCodeCamp. I've decided to start with
 
 Click here to see the page with al the stuff from Laurens his live-coding lesson and click [here](https://github.com/davidvanr21/functional-programming/wiki/freeCodeCamp) to watch the things I've learned from [freeCodeCamp](https://www.freecodecamp.org/learn/).
 
+## Monday 26 October
+Today was not a very productive day. In the morning I followed the class from Danny about API's, sync and async. This was very difficult for me and hard to follow. At the begin of the afternoon, I had some problems with the studenthouse I'm living in, so that took all my time from the rest of the day.
 
 # Week 1
 ## Friday 23 October
-Today 
+-
 
 ## Thursday 22 October
 Today was a really productive day on the aspect of practising. I've watched 4 video's of funFunFunction and really went into the code. I've documented the things I learned in the Code Training aspect. I did several exercises with simple code functions and tried to explain them.
