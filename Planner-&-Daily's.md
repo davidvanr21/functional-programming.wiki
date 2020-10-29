@@ -9,6 +9,9 @@ Todo's
 - Practise with survey
 
 # Week 2
+## Wednesday 28 October
+Today I almost finished the freeCodeCamp about the basics of JavaScript. It took much longer than I thought, but I felt that I needed this knowledge first. Tomorrow I want to do some exercises with the survey data because that is a very good exercise for the case we're working on. I'm still behind on the concept of the case because I'm only focused on learning to code. Maybe it's better to focus on that part tomorrow so I can find out which way I will go with this project.
+
 ## Tuesday 27 October
 Today was a good day. The day started with a live coding lesson from Laurens which was very useful. In VizHub he wrote the code and I was trying to type the same code in my Notion. I wrote annotations next to it and information that helped me with understanding the code. The most important lesson is ordening of the code. It's very clear for other people who are watching your code that you put the functions at the bottom and call them at the top of your project. This way the viewer can dive into the code whether he wants it or not. 
 Next I've been busy with exercises from freeCodeCamp. I've decided to start with "the basics of JavaScript" so I have a clear vision in the code and don't stuck on the basic elements. Much stuff is very logic, but it feels good to go back to the basics. When I'm finished with this course, I want to start with the course that is focused on working with data.
