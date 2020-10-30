@@ -1,13 +1,3 @@
-# Overall planner
-Thursday
-- freeCodeCamp
-- Fun Fun Function
-
-Todo's
-- Debriefing Volkskrant
-- Learning coding
-- Practise with survey
-
 # Week 2
 ## Friday 30 october
 Today I've updated my ReadME. It was all empty before so I put as much as possible in the file. 
