@@ -9,6 +9,12 @@ Todo's
 - Practise with survey
 
 # Week 2
+## Friday 30 october
+Today I've updated my ReadME. It was all empty before so I put as much as possible in the file. 
+
+## Tuesday 29 October
+It was a bit of a chaotic day. But I made a todo list so I have a clear vision of the things that need to be done the coming days. Unfortunately I still nog have been able to practise with the survey data. I really want to exercise with the data but just don't make time for it. That's something I need to work on. Today I gave Ralf feedback on his project. In an github issue I described my opinion on his work.
+
 ## Wednesday 28 October
 Today I almost finished the freeCodeCamp about the basics of JavaScript. It took much longer than I thought, but I felt that I needed this knowledge first. Tomorrow I want to do some exercises with the survey data because that is a very good exercise for the case we're working on. I'm still behind on the concept of the case because I'm only focused on learning to code. Maybe it's better to focus on that part tomorrow so I can find out which way I will go with this project.
 
