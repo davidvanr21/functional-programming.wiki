@@ -87,7 +87,7 @@ To come up with a good codeline, I am writing exactly what I want the code to do
 
 *From the variable "animals" I want to show the "name" of the "species" that are equal to "dog".*
 
-I askes Chelsea Doeleman to help me out. She came with the next code:
+I asked [Chelsea Doeleman](https://github.com/chelseadoeleman/) to help me out. She came with the next code:
 
 ```jsx
 console.log(dogs.map(dog => dog.name))
