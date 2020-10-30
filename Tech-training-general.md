@@ -23,3 +23,16 @@ Commands for the Terminal I learned:
 - `git commit -m '<message>'`
 - `git push`
 - `git pull`
+
+## Terminology
+- Functions are values
+- NaN means "Not a Number"
+- camelCase: spell each word with capital first-letter except the first word
+
+
+What are higher functions good for?
+
+Composition > small functions into other functions
+Call-back functions
+
+Filter will loop trough each item of the array You can use the function "find" to get a result of 1 array.
