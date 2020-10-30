@@ -1,7 +1,7 @@
 # General
 [Debrief ](https://github.com/davidvanr21/functional-programming/wiki/Debrief-&-Research)
 
-[Logbook](https://github.com/davidvanr21/functional-programming/wiki/Planner-&-Daily's)
+[Logbook](https://github.com/davidvanr21/functional-programming/wiki/Logbook)
 
 # Concept Creation
 
