@@ -9,9 +9,7 @@ In this videos we will practise with a few different Higher Order Functions
 All this functions are based on list-transformation. They turn your list into something else. 
 
 ## Part 1 - Filter
-Functions are values
-
-Basic function
+Example of a basic function:
 
 ```jsx
 console.log('Fun Fun Function')
@@ -24,11 +22,11 @@ var waffle = triple
 console.log(waffle(30))
 ```
 
-Result in console === "90"
+Result in console = "90"
 
 *Exercise filtering data*
 
-First I made this array which is a variable with an array. It contains the kind of animal and a name that is given by each animal.
+First I made this  variable with an array. It contains the kind of animal and a name that is given by each animal.
 
 ```jsx
 console.log('Fun Fun Function - Animals')
@@ -63,7 +61,7 @@ var isDog = function(animal){
 var dogs = animals.filter(isDog)
 ```
 
-The var isDog is just a function that checks of an object is a dog. It had nothing to do with filtering yet. The var dog will handle the filtering of the object.
+The ```var isDog``` is just a function that checks of an object is a dog. It had nothing to do with filtering yet. The ```var dogs``` will handle the filtering of the object.
 
 It's also possible to do the exact opposite. By this I mean filtering all the objects except the dogs. You can use the "reject" in stead of "filter".
 
@@ -77,7 +75,7 @@ So what are we seeing when we console.log the "dogs" variable? This is what will
 
 But now I just want to see the name of the dogs. How could we do this?
 
-First I tried this method. But it won't work here because it will nog select the parts within the arrays of the name and species. But it will look voor the entire codeline. First I thought it will pick only the "name" of the array because I've set "0" in the codeline.
+First I tried this method. But it didn't work because it will not select the parts within the arrays of the name and species. But it will look for the entire codeline. First I thought it will pick only the "name" of the array because I've set "0" in the codeline.
 
 ```jsx
 console.log(dogs.slice(0))
@@ -97,19 +95,8 @@ With this codeline, the browser will loop all dogs and will only show the names 
 
 <img width="463" alt="Screenshot 2020-10-22 at 12 51 33" src="https://user-images.githubusercontent.com/50579850/96862534-e3246e00-1465-11eb-86d4-09c36c11a316.png">
 
-## General theory
-
-What are higher functions good for?
-
-- Composition > small functions into other functions
-
-Call-back functions
-
-Filter will loop trough each item of the array
-You can use the function "find" to get a result of 1 array.
-
 ## Part 2 - Maps
-Also like a filter, it goed through an array. But unlike "filter" it doesn't throw the objects away, instead it transforms them.
+Also like a "filter", map goes through an array. But unlike "filter" it doesn't throw the objects away, instead it transforms them.
 We will use the same animals array as in part 1.
 Because "map" is also a function on the array object, we can use it like this:
 ```jsx
