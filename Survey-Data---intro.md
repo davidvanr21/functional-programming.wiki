@@ -1,1 +1,0 @@
-This part of the project is to practise with cleaning data. The data I use is from a survey that is filled in by 94 CMD-students. The questions vary from shoe size to side job to future vision. The data is ignored with a gitignore file to protect the privacy of the students.
